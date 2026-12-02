@@ -25,29 +25,23 @@ Contoh satu data: nama = Imboost, jam = 8, status = 0.
 | urutkanJam | Mengurutkan jadwal dari jam paling awal (bubble sort) |
 | cariVitamin | Mencari jadwal berdasarkan nama (sequential search) |
 
-## 3. Flowchart Alur Utama
-```mermaid
-flowchart TD
-    A([Mulai]) --> B[Siapkan array 20 data dan jumlah = 5]
-    B --> C[Tampilkan menu]
-    C --> D[/Baca pilihan/]
-    D --> E{Pilihan}
-    E -->|1| F[tambahData]
-    E -->|2| G[tampilData]
-    E -->|3| H[tandaiDiminum]
-    E -->|4| I[cekTerlewat]
-    E -->|5| J[urutkanJam]
-    E -->|6| K[cariVitamin]
-    E -->|salah| L[Tampilkan pilihan tidak valid]
-    E -->|0| M[Tampilkan pesan keluar]
-    F --> C
-    G --> C
-    H --> C
-    I --> C
-    J --> C
-    K --> C
-    L --> C
-    M --> N([Selesai])
+## 3. Pseudocode Alur Utama
+```
+MULAI
+  Siapkan array vitamin (kapasitas 20) dan jumlah = 5 (data contoh)
+  ULANGI
+    Tampilkan menu
+    Baca pilihan
+    JIKA pilihan = 1, panggil tambahData
+    JIKA pilihan = 2, panggil tampilData
+    JIKA pilihan = 3, panggil tandaiDiminum
+    JIKA pilihan = 4, panggil cekTerlewat
+    JIKA pilihan = 5, panggil urutkanJam
+    JIKA pilihan = 6, panggil cariVitamin
+    JIKA pilihan salah, tampilkan "Pilihan tidak valid"
+  SAMPAI pilihan = 0
+  Tampilkan pesan keluar
+SELESAI
 ```
 
 ## 4. Kendala dan Perbaikan
