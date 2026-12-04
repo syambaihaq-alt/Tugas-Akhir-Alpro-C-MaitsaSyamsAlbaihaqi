@@ -3,4 +3,4 @@
 
 Nama: Maitsa Syams Al Baihaqi
 
-Kelas: 1B MKB
+Kelas: MKB 1B
